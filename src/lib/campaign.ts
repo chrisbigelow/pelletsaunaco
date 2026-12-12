@@ -10,9 +10,9 @@ export const campaign = {
   batchSize: 100,
   /** Deposits received so far. Update as reservations come in; it drives the progress bars. */
   reserved: 0,
-  /** When the remaining balance is charged. */
+  /** Month production begins; each balance is charged as that stove goes into production. */
   productionMonth: 'June 2027',
-  /** Estimated month the first batch ships, shown wherever the buyer sees the price. Google requires it on pre-order pages. */
+  /** Estimated month the first deliveries begin (not when every stove arrives), shown wherever the buyer sees the price. Google requires it on pre-order pages. */
   shipMonth: 'June 2027',
   /** First day of shipMonth as an ISO date, for the product page's structured data. Keep in sync with shipMonth. */
   shipDate: '2027-06-01',
