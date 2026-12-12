@@ -53,7 +53,7 @@ const paymentSteps = [
   },
   {
     title: 'Balance at production',
-    body: `Your remaining ${usd(balance)}, plus any shipping and sales tax, isn’t charged until your stove goes into production in ${campaign.productionMonth}.`,
+    body: `Your remaining ${usd(balance)}, plus any shipping and sales tax, isn’t charged until your stove goes into production. Production begins in ${campaign.productionMonth}.`,
   },
 ];
 
@@ -193,7 +193,7 @@ const productSchema = {
           <p class="buy-price-note">
             Reserve with only <strong>{usd(campaign.deposit)} down today</strong>. Fully refundable.<br />
             The remaining balance is charged when production begins in {campaign.productionMonth}.<br />
-            Estimated to ship {campaign.shipMonth}.
+            First deliveries are estimated to begin in {campaign.shipMonth}.
           </p>
           <BatchProgress size="compact" />
         </div>
@@ -233,7 +233,7 @@ const productSchema = {
           <dl class="founders-payment">
             <div><dt>Today</dt><dd>{usd(campaign.deposit)} down, fully refundable</dd></div>
             <div><dt>At production</dt><dd>{usd(balance)} + shipping and tax</dd></div>
-            <div><dt>Ships</dt><dd>{campaign.shipMonth} (estimated)</dd></div>
+            <div><dt>Deliveries begin</dt><dd>{campaign.shipMonth} (estimated)</dd></div>
           </dl>
           <a href={reserveHref} class="btn btn-clay founders-cta">Reserve for {usd(campaign.deposit)} <Icon name="arrow-right" size={14} /></a>
         </div>

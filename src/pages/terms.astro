@@ -35,7 +35,7 @@ import { campaign, balance, usd, shippingTerms } from '../lib/campaign';
     <section>
       <h2>Your balance and saved card</h2>
       <p>
-        When you reserve, your card is saved securely with Stripe. By paying your deposit, you authorize us to charge that card for your balance, plus shipping and any sales tax required by law, when your stove goes into production, currently expected in {campaign.productionMonth}.
+        When you reserve, your card is saved securely with Stripe. By paying your deposit, you authorize us to charge that card for your balance, plus shipping and any sales tax required by law, when your stove goes into production. Production is currently expected to begin in {campaign.productionMonth}.
       </p>
       <p>
         We will email you at least 14 days before charging your balance, with the exact amount. You can cancel before that charge for a full refund of your deposit. If the charge fails, we will contact you to arrange payment. If we cannot collect the balance, we may cancel your reservation and refund your deposit.
@@ -53,7 +53,7 @@ import { campaign, balance, usd, shippingTerms } from '../lib/campaign';
     <section>
       <h2>Delays and cancellations</h2>
       <p>
-        {campaign.productionMonth} is our current estimate, not a guarantee. If the date changes, we will email you with a revised estimate, and you can cancel for a full refund of everything you have paid so long as your stove has not shipped.
+        {campaign.shipMonth} is our current estimate for when production and the first deliveries begin. It is not a guarantee, and not every stove will be delivered that month. If the date changes, we will email you with a revised estimate, and you can cancel for a full refund of everything you have paid so long as your stove has not shipped.
       </p>
       <p>
         If you want to cancel after your balance has been charged and before your stove ships, <a href="/#contact">contact us</a> and we will refund everything you have paid. If we are ever unable to build or deliver your stove, we will refund everything you have paid.
